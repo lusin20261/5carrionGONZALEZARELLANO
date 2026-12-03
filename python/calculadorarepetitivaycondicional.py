@@ -37,3 +37,14 @@ while True:
     elif opcion == "d":
         num1 = input ("Ingresa el primer numero:")
         num1 = int (num1)
+        num2 = input ("Ingresa el segundo numero:")
+        num2 = int (num2)
+        print ("el resultado de la division es:", num1/num2)
+
+    elif opcion == "e":
+        print ("gracias por usar la calculadora del VVVN")
+        break 
+
+    else: 
+        print("opcion incorrecta, intente de nuevo")
+        
